@@ -6,7 +6,7 @@ Se implementan desde cero los tres algoritmos clásicos asociados a un HMM — *
 
 ## Contenido
 
-- `PR6_TSST_portfolio.ipynb` — notebook con todo el desarrollo, organizado en:
+- `trabajo_hmm` — notebook con todo el desarrollo, organizado en:
   1. Definición y muestreo de un HMM Gaussiano
   2. Comparativa entre variantes de HMM
   3. Problema de evaluación (Forward)
@@ -28,7 +28,7 @@ Cada uno contiene secuencias normalizadas de vibración y velocidad de funcionam
 
 ```bash
 pip install hmmlearn numpy scipy matplotlib pandas
-jupyter notebook PR6_TSST_portfolio.ipynb
+jupyter notebook trabajo_hmm.ipynb
 ```
 
 Ejecutar desde este mismo directorio para que las rutas relativas a `data/` funcionen correctamente.
