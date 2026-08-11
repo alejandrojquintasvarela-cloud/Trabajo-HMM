@@ -16,7 +16,7 @@ Se implementan desde cero los tres algoritmos clásicos asociados a un HMM — *
 
 ## Datos
 
-El caso de uso de la Sección 7 requiere los siguientes ficheros (incluidos en este directorio, en `data/`):
+El caso de uso de la Sección 7 requiere los siguientes ficheros :
 - `sin_averias.csv`
 - `fallo_componente.csv`
 - `uso_inapropiado.csv`
@@ -31,7 +31,7 @@ pip install hmmlearn numpy scipy matplotlib pandas
 jupyter notebook trabajo_hmm.ipynb
 ```
 
-Ejecutar desde este mismo directorio para que las rutas relativas a `data/` funcionen correctamente.
+Ejecutar desde este mismo directorio.
 
 ## Tecnologías
 
